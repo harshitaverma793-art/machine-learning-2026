@@ -1,0 +1,13 @@
+{
+  "base_url": "/",
+  "hostname": "localhost",
+  "password": false,
+  "pid": 17936,
+  "port": 8888,
+  "root_dir": "C:\\ml-2026",
+  "secure": false,
+  "sock": "",
+  "token": "87a4b619545757c4368e0d793673c34184885bca43f9e564",
+  "url": "http://localhost:8888/",
+  "version": "2.20.0"
+}
