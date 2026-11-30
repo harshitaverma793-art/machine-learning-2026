@@ -1,0 +1,13 @@
+{
+  "shell_port": 61582,
+  "iopub_port": 61583,
+  "stdin_port": 61584,
+  "control_port": 61586,
+  "hb_port": 61585,
+  "ip": "127.0.0.1",
+  "key": "2869b5b0-a8849318d85bf772bedb7001",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "C:\\ml-2026\\notebooks\\Untitled.ipynb"
+}
